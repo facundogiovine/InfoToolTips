@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: InfoToolTips
+## Notes: Class-colored names and the unit's target in tooltips.
+## Version: 1.0.0
+
+InfoToolTips.lua
